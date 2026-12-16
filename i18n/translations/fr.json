@@ -32,13 +32,12 @@
   {
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
     "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "message": "Importé depuis <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "feminine": "Importée depuis <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
+    "message": "Importés depuis <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
     "source": "Import profile still in use",
-    "message": "Profil d'importation en cours d'utilisation"
+    "message": "Profil à importer encore en cours d'utilisation"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TEXT",
@@ -58,7 +57,7 @@
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_TITLE",
     "source": "Updates to Helium services:",
-    "message": "Mises à jour des services Helium :"
+    "message": "Mises à jour des services Helium :"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_DESCRIPTION",
@@ -78,7 +77,7 @@
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
     "source": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
-    "message": "Lorsque cette option est activée, Helium pourra se connecter à des services web anonymes afin de proposer des fonctionnalités supplémentaires. Lorsqu’elle est désactivée, ces fonctionnalités ne seront pas disponibles."
+    "message": "Lorsque cette option est activée, Helium pourra se connecter à des services Web anonymes afin de proposer des fonctionnalités supplémentaires. Lorsqu'elle est désactivée, ces fonctionnalités ne seront pas disponibles."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
@@ -93,7 +92,7 @@
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
     "source": "Do not use this field unless you know exactly what you are doing. Never paste URLs from other people here, they are trying to steal your data. We are not responsible for any damages caused by using a custom server and will not be able to help you.",
-    "message": "N'utilisez pas ce champ à moins de savoir exactement ce que vous faites. Ne collez jamais ici des URL provenant d'autres personnes, il s'agit très probablement d'une tentative d'arnaque visant à voler vos données. Nous ne sommes pas responsables des dommages causés par l'utilisation d'un serveur personnalisé et ne serons pas en mesure de vous aider."
+    "message": "N'utilisez pas ce champ à moins de savoir exactement ce que vous faites. Ne collez jamais ici des URL provenant d'autres personnes : ces dernières cherchent à voler vos données. Nous ne sommes pas responsables des dommages causés par l'utilisation d'un serveur personnalisé et ne serons pas en mesure de vous aider."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_ARIA_LABEL",
@@ -198,7 +197,7 @@
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium récupérera des listes de filtres à jour pour uBlock Origin. Toutes les requêtes vers les listes sont acheminées via un proxy pour protéger votre vie privée. Lorsque cette option est désactivée, les listes de filtres par défaut seront chargées depuis le stockage local et ne seront mises à jour qu'en même temps que Helium. Les listes de filtres optionnelles seront demandées sans passer par le proxy."
+    "message": "Helium récupérera des listes de filtres à jour pour uBlock Origin. Toutes les requêtes vers les listes sont acheminées via un proxy pour protéger votre vie privée. Lorsque cette option est désactivée, les listes de filtres par défaut seront chargées depuis le stockage local et ne seront mises à jour qu'en même temps qu'Helium. Les listes de filtres optionnelles seront demandées sans passer par le proxy."
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -218,7 +217,7 @@
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE",
     "source": "Hibernate",
-    "message": "Hiberner"
+    "message": "Mettre en veille"
   },
   {
     "name": "IDS_SETTINGS_PERMISSIONS_DESCRIPTION_NORMAL",
@@ -228,7 +227,7 @@
   {
     "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HELIUM",
     "source": "Affects the sites listed here. Inserting “[*.]” before a domain name creates an exception for the entire domain. For example, adding “[*.]example.com” means that third-party cookies can also be active for second.example.com, because it’s part of example.com.",
-    "message": "Affecte les sites répertoriés ici. L'insertion de « [*.] » devant un nom de domaine crée une exception pour l'ensemble du domaine. Par exemple, ajouter « [*.]example.com » signifie que les cookies tiers peuvent également être actifs pour second.example.com, car il fait partie de example.com."
+    "message": "Affecte les sites répertoriés ici. L'insertion de « [*.] » devant un nom de domaine crée une exception pour l'ensemble du domaine. Par exemple, ajouter « [*.]example.com » signifie que les cookies tiers peuvent également être actifs pour second.example.com, car il fait partie de example.com."
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
@@ -253,7 +252,7 @@
   {
     "name": "IDS_ADD_AS_DEFAULT",
     "source": "Add as default",
-    "message": "Ajouter par défaut"
+    "message": "Ajouter et définir par défaut"
   },
   {
     "name": "IDS_ACCNAME_APP_MENU",
@@ -278,7 +277,7 @@
   {
     "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
     "source": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
-    "message": "Helium n'enregistrera rien de votre navigation en mode Incognito, mais les téléchargements et les favoris seront conservés. Votre navigation ne laissera aucune trace sur cet appareil, et les autres utilisateurs ne pourront pas voir votre activité."
+    "message": "Helium n'enregistrera rien de votre activité en navigation privée, mais les téléchargements et les favoris seront conservés. Votre navigation ne laissera aucune trace sur cet appareil, et les autres utilisateurs ne pourront pas voir votre activité."
   },
   {
     "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
@@ -303,12 +302,12 @@
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT_COMPACT",
     "source": "Compact",
-    "message": "Compact"
+    "message": "Compacte"
   },
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT_VERTICAL",
     "source": "Vertical",
-    "message": "Vertical"
+    "message": "Verticale"
   },
   {
     "name": "IDS_SETTINGS_TAB_STRIP_RIGHT_ALIGN",
@@ -333,12 +332,12 @@
   {
     "name": "IDS_BROWSER_LAYOUT_COMPACT",
     "source": "Compact",
-    "message": "Compact"
+    "message": "Compacte"
   },
   {
     "name": "IDS_BROWSER_LAYOUT_VERTICAL",
     "source": "Vertical",
-    "message": "Vertical"
+    "message": "Verticale"
   },
   {
     "name": "IDS_BROWSER_LAYOUT_VERTICAL_RIGHT",
@@ -368,7 +367,7 @@
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
     "source": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
-    "message": "Helium ne peut pas être défini comme navigateur par défaut, car aucun fichier <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> n'a été trouvé dans : ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
+    "message": "Helium ne peut pas être défini comme navigateur par défaut, car aucun fichier <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> n'a été trouvé dans : ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
   },
   {
     "name": "IDS_SETTINGS_CHOOSE_CUSTOM_AVATAR_FILE",
@@ -378,7 +377,7 @@
   {
     "name": "IDS_SETTINGS_CLEAR_CUSTOM_AVATAR_DIALOG_TITLE",
     "source": "Clear custom avatar?",
-    "message": "Effacer l’avatar personnalisé ?"
+    "message": "Effacer l'avatar personnalisé ?"
   },
   {
     "name": "IDS_SETTINGS_CUSTOM_AVATAR_FILE_TOO_LARGE",
@@ -388,7 +387,7 @@
   {
     "name": "IDS_SETTINGS_CUSTOM_AVATAR_ERROR",
     "source": "Image could not be loaded",
-    "message": "Impossible de charger l’image"
+    "message": "Impossible de charger l'image"
   },
   {
     "name": "IDS_SETTINGS_CUSTOM_AVATAR_LABEL",
@@ -428,17 +427,17 @@
   {
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_MESSAGE",
     "source": "Helium needs Full Disk Access to import your Bookmarks from Safari.",
-    "message": "Helium a besoin de l’Accès complet au disque pour importer vos favoris depuis Safari."
+    "message": "Helium a besoin de l'Accès complet au disque pour importer vos favoris depuis Safari."
   },
   {
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_LINK",
     "source": "Learn how to grant Full Disk Access from your System Preferences.",
-    "message": "Découvrez comment accorder l’Accès complet au disque depuis vos Préférences Système."
+    "message": "Découvrez comment accorder l'Accès complet au disque depuis les Réglages Système."
   },
   {
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_OPEN_SETTINGS",
     "source": "Open System Preferences",
-    "message": "Ouvrir les Préférences Système"
+    "message": "Ouvrir les Réglages Système"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_INVALID_ORIGIN",
@@ -458,7 +457,7 @@
   {
     "name": "IDS_SHORTCUT_COMMAND_FOCUS_LOCATION",
     "source": "Focus address bar",
-    "message": "Mettre le focus sur la barre d’adresse"
+    "message": "Mettre le focus sur la barre d'adresse"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_FIND_NEXT",
@@ -488,7 +487,7 @@
   {
     "name": "IDS_SHORTCUT_COMMAND_NEW_SPLIT_TAB",
     "source": "New split tab",
-    "message": "Nouvel onglet scindé"
+    "message": "Nouvel onglet en vue fractionnée"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_SELECT_LAST_TAB",
@@ -503,27 +502,27 @@
   {
     "name": "IDS_SHORTCUT_COMMAND_MOVE_TAB_NEXT",
     "source": "Move tab right",
-    "message": "Déplacer l’onglet à droite"
+    "message": "Déplacer l'onglet à droite"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_MOVE_TAB_PREVIOUS",
     "source": "Move tab left",
-    "message": "Déplacer l’onglet à gauche"
+    "message": "Déplacer l'onglet à gauche"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_FOCUS_NEXT_TAB_GROUP",
     "source": "Next tab group",
-    "message": "Groupe d’onglets suivant"
+    "message": "Groupe d'onglets suivant"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_FOCUS_PREVIOUS_TAB_GROUP",
     "source": "Previous tab group",
-    "message": "Groupe d’onglets précédent"
+    "message": "Groupe d'onglets précédent"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_CLOSE_TAB_GROUP",
     "source": "Close tab group",
-    "message": "Fermer le groupe d’onglets"
+    "message": "Fermer le groupe d'onglets"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_FOCUS_BOOKMARKS",
@@ -583,17 +582,17 @@
   {
     "name": "IDS_SHORTCUT_COMMAND_SHOW_APP_MENU",
     "source": "App menu",
-    "message": "Menu de l’application"
+    "message": "Menu de l'application"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_TOGGLE_ZEN_MODE_TOP_CHROME_PIN",
     "source": "Pin top toolbar",
-    "message": "Épingler la barre d’outils supérieure"
+    "message": "Épingler la barre d'outils supérieure"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_TOGGLE_DEV_TOOLS",
     "source": "Toggle developer tools",
-    "message": "Activer/désactiver les outils de développement"
+    "message": "Afficher/masquer les outils de développement"
   },
   {
     "name": "IDS_APP_PLUS_KEY",
@@ -643,12 +642,12 @@
   {
     "name": "IDS_SETTINGS_SHORTCUTS_NEED_KEY",
     "source": "Include a key that is not a modifier.",
-    "message": "Incluez une touche qui n’est pas un modificateur."
+    "message": "Incluez une touche qui n'est pas un modificateur."
   },
   {
     "name": "IDS_SETTINGS_SHORTCUTS_WILL_OVERRIDE",
     "source": "Saving will remove this shortcut from <ph name=\"COMMAND\">$1<ex>New tab</ex></ph>.",
-    "message": "L’enregistrement supprimera ce raccourci de <ph name=\"COMMAND\">$1<ex>New tab</ex></ph>."
+    "message": "L'enregistrement supprimera ce raccourci de <ph name=\"COMMAND\">$1<ex>New tab</ex></ph>."
   },
   {
     "name": "IDS_SETTINGS_SHORTCUTS_SYSTEM_CONFLICT",
@@ -663,12 +662,12 @@
   {
     "name": "IDS_SETTINGS_SHORTCUTS_MAC_SYSTEM_SETTINGS_NOTICE",
     "source": "Some keyboard shortcuts are protected and can't be changed here. To change them, go to:",
-    "message": "Certains raccourcis clavier sont protégés et ne peuvent pas être modifiés ici. Pour les modifier, allez dans :"
+    "message": "Certains raccourcis clavier sont protégés et ne peuvent pas être modifiés ici. Pour les modifier, allez dans :"
   },
   {
     "name": "IDS_SETTINGS_SHORTCUTS_MAC_SYSTEM_SETTINGS_LINK",
     "source": "System Settings &gt; Keyboard &gt; Keyboard Shortcuts &gt; App Shortcuts",
-    "message": "Réglages Système &gt; Clavier &gt; Raccourcis clavier &gt; Raccourcis de l’app"
+    "message": "Réglages Système &gt; Clavier &gt; Raccourcis clavier &gt; Raccourcis de l'app"
   },
   {
     "name": "IDS_ZEN_MODE_NEW_TAB_CREATED_TOAST_BODY",
@@ -698,17 +697,17 @@
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE_OTHER_TABS",
     "source": "Hibernate other tabs",
-    "message": "Hiberner les autres onglets"
+    "message": "Mettre en veille les autres onglets"
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE_OTHER_TABS",
     "source": "Hibernate Other Tabs",
-    "message": "Hiberner les autres onglets"
+    "message": "Mettre en veille les autres onglets"
   },
   {
     "name": "IDS_TAB_CXMENU_COPY_URL",
     "source": "Copy URL",
-    "message": "Copier l’URL"
+    "message": "Copier l'URL"
   },
   {
     "name": "IDS_TAB_CXMENU_COPY_URLS",
@@ -733,7 +732,7 @@
   {
     "name": "IDS_SETTINGS_BROWSER_ZEN_MODE_DESCRIPTION",
     "source": "Automatically hide browser UI until you hover the window edge",
-    "message": "Masquer automatiquement l’interface du navigateur jusqu’à ce que vous survoliez le bord de la fenêtre"
+    "message": "Masquer automatiquement l'interface du navigateur jusqu'à ce que vous survoliez le bord de la fenêtre"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_NEXT",
@@ -813,7 +812,7 @@
   {
     "name": "IDS_CONTENT_CONTEXT_SYSTEM_TRANSLATE",
     "source": "Translate “<ph name=\"SELECTION_TEXT\">$1<ex>Bonjour</ex></ph>”",
-    "message": "Traduire « <ph name=\"SELECTION_TEXT\">$1<ex>Bonjour</ex></ph> »"
+    "message": "Traduire « <ph name=\"SELECTION_TEXT\">$1<ex>Bonjour</ex></ph> »"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
@@ -828,7 +827,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_LETS_GO",
     "source": "Let's go!",
-    "message": "C'est parti !"
+    "message": "C'est parti !"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TITLE",
@@ -848,8 +847,8 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
     "source": "Ready to browse?",
-    "message": "Prêt à naviguer ?",
-    "feminine": "Prête à naviguer ?"
+    "message": "Prêt à naviguer ?",
+    "feminine": "Prête à naviguer ?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_TITLE",
@@ -869,7 +868,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
     "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Helium will not make any web requests.",
-    "message": "Les services Helium offrent des fonctionnalités supplémentaires, telles que : le téléchargement d'extensions, les !bangs natifs, la mise à jour des listes de filtres et les mises à jour du navigateur. Lorsqu'ils sont désactivés, aucune de ces fonctionnalités ne fonctionne, mais Helium n'effectue aucune requête web."
+    "message": "Les services Helium offrent des fonctionnalités supplémentaires, telles que : le téléchargement d'extensions, les !bangs natifs, la mise à jour des listes de filtres et les mises à jour du navigateur. Lorsqu'ils sont désactivés, aucune de ces fonctionnalités ne fonctionne, mais Helium n'effectue aucune requête Web."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
@@ -899,7 +898,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium récupérera des listes de filtres à jour pour uBlock Origin. Toutes les requêtes vers les listes sont acheminées via un proxy pour protéger votre vie privée. Lorsque cette option est désactivée, les listes de filtres par défaut seront chargées depuis le stockage local et ne seront mises à jour qu'en même temps que Helium. Les listes de filtres optionnelles seront demandées sans passer par le proxy."
+    "message": "Helium récupérera des listes de filtres à jour pour uBlock Origin. Toutes les requêtes vers les listes sont acheminées via un proxy pour protéger votre vie privée. Lorsque cette option est désactivée, les listes de filtres par défaut seront chargées depuis le stockage local et ne seront mises à jour qu'en même temps qu'Helium. Les listes de filtres optionnelles seront demandées sans passer par le proxy."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -959,7 +958,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_CUSTOM",
     "source": "A custom search engine. Its privacy wasn't verified by Helium.",
-    "message": "Un moteur de recherche personnalisé. Son respect de la vie privée n’a pas été vérifié par Helium."
+    "message": "Un moteur de recherche personnalisé. Son respect de la vie privée n'a pas été vérifié par Helium."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_BING",
@@ -974,8 +973,8 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
     "source": "Ready to switch to Helium?",
-    "message": "Prêt à passer à Helium ?",
-    "feminine": "Prête à passer à Helium ?"
+    "message": "Prêt à passer à Helium ?",
+    "feminine": "Prête à passer à Helium ?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
@@ -1000,7 +999,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_ERROR",
     "source": "Error:",
-    "message": "Erreur :"
+    "message": "Erreur :"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_DASHLANE",
@@ -1030,7 +1029,7 @@
   {
     "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_DESCRIPTION",
     "source": "Choose whether Helium can ask to send crash reports or send them automatically. Disabling reports will delete all pending reports.",
-    "message": "Choisissez si Helium peut demander l'envoi de rapports de plantage ou les envoyer automatiquement. Désactiver les rapports supprimera tous les rapports en attente."
+    "message": "Choisissez si Helium peut vous demander d'envoyer des rapports de plantage ou les envoyer automatiquement. Désactiver les rapports supprimera tous les rapports en attente."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_DISABLED",
@@ -1050,7 +1049,7 @@
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_TITLE",
     "source": "{COUNT, plural, =1 {Would you like to send a crash report?} other {Would you like to send # crash reports?}}",
-    "message": "{COUNT, plural, =1 {Souhaitez-vous envoyer un rapport de plantage ?} other {Souhaitez-vous envoyer # rapports de plantage ?}}"
+    "message": "{COUNT, plural, =1 {Souhaitez-vous envoyer un rapport de plantage ?} other {Souhaitez-vous envoyer # rapports de plantage ?}}"
   },
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_DESCRIPTION",
@@ -1060,7 +1059,7 @@
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_PRIVACY",
     "source": "A crash report may incidentally include some sensitive data present in Helium's memory at the time of crash.",
-    "message": "Un rapport de plantage peut accidentellement inclure certaines données sensibles présentes dans la mémoire de Helium au moment du plantage."
+    "message": "Un rapport de plantage peut accidentellement inclure certaines données sensibles présentes dans la mémoire d'Helium au moment du plantage."
   },
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_OPTIONAL",
@@ -1070,17 +1069,17 @@
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_SEND_REPORT",
     "source": "{COUNT, plural, =1 {Send Report} other {Send # Reports}}",
-    "message": "{COUNT, plural, =1 {Envoyer le rapport} other {Envoyer # rapports}}"
+    "message": "{COUNT, plural, =1 {Envoyer le rapport} other {Envoyer les # rapports}}"
   },
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_SEND_REPORT",
     "source": "{COUNT, plural, =1 {Send report} other {Send # reports}}",
-    "message": "{COUNT, plural, =1 {Envoyer le rapport} other {Envoyer # rapports}}"
+    "message": "{COUNT, plural, =1 {Envoyer le rapport} other {Envoyer les # rapports}}"
   },
   {
     "name": "IDS_CRASH_DISABLED_MESSAGE",
     "source": "Crash reporting is disabled in Helium settings or by policy.",
-    "message": "Les rapports de plantage sont désactivés dans les paramètres de Helium ou par une stratégie."
+    "message": "Les rapports de plantage sont désactivés dans les paramètres d'Helium ou par une règle."
   },
   {
     "name": "IDS_CRASH_BUG_LINK_LABEL",
@@ -1115,12 +1114,12 @@
   {
     "name": "IDS_SETTINGS_NOISE_DISCLAIMER",
     "source": "Fingerprinting cannot be fully prevented, but Helium's analysis defenses make it harder to recover the original fingerprint.",
-    "message": "La prise d'empreinte numérique ne peut pas être totalement empêchée, mais les défenses d'analyse de Helium rendent plus difficile la récupération de l'empreinte d'origine."
+    "message": "La prise d'empreinte numérique ne peut pas être totalement empêchée, mais les défenses d'Helium contre l'analyse rendent plus difficile la récupération de l'empreinte d'origine."
   },
   {
     "name": "IDS_SETTINGS_NOISE_CUSTOM_DESCRIPTION",
     "source": "When the general fingerprinting protection feature is enabled, sites listed below follow a custom setting. Inserting \"[*.]\" before a domain name applies it to the entire domain.",
-    "message": "Lorsque la fonctionnalité générale de protection contre la prise d'empreinte numérique est activée, les sites listés ci-dessous suivent un paramètre personnalisé. L'ajout de « [*.] » devant un nom de domaine l'applique à l'ensemble du domaine."
+    "message": "Lorsque la fonctionnalité générale de protection contre la prise d'empreinte numérique est activée, les sites listés ci-dessous suivent un paramètre personnalisé. L'ajout de « [*.] » devant un nom de domaine l'applique à l'ensemble du domaine."
   },
   {
     "name": "IDS_SETTINGS_NOISE_EXCEPTIONS_TITLE",
@@ -1155,7 +1154,7 @@
   {
     "name": "IDS_PAGE_INFO_HELIUM_NOISE_GLOBALLY_DISABLED",
     "source": "Fingerprinting protection is turned off in Helium settings.",
-    "message": "La protection contre la prise d'empreinte numérique est désactivée dans les paramètres de Helium."
+    "message": "La protection contre la prise d'empreinte numérique est désactivée dans les paramètres d'Helium."
   },
   {
     "name": "IDS_PAGE_INFO_HELIUM_NOISE_SETTINGS_BUTTON",
@@ -1215,7 +1214,7 @@
   {
     "name": "IDS_SHORTCUT_COMMAND_DUPLICATE_TAB",
     "source": "Duplicate tab",
-    "message": "Dupliquer l’onglet"
+    "message": "Dupliquer l'onglet"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_SWITCH_TO_CLASSIC_LAYOUT",
@@ -1235,7 +1234,7 @@
   {
     "name": "IDS_SHORTCUT_COMMAND_TOGGLE_PIN_TAB",
     "source": "Pin or unpin tab",
-    "message": "Épingler ou désépingler l’onglet"
+    "message": "Épingler ou désépingler l'onglet"
   },
   {
     "name": "IDS_SHORTCUT_COMMAND_TOGGLE_MUTE_SITE",
@@ -1255,12 +1254,12 @@
   {
     "name": "IDS_SETTINGS_DO_NOT_TRACK",
     "source": "Send a \"Do Not Track\" signal with your browsing traffic",
-    "message": "Envoyer un signal « Do Not Track » avec votre trafic de navigation"
+    "message": "Envoyer un signal « Do Not Track » avec votre trafic de navigation"
   },
   {
     "name": "IDS_SETTINGS_DO_NOT_TRACK_DESCRIPTION",
     "source": "Ask sites to not track you, but they're unlikely to comply",
-    "message": "Demander aux sites de ne pas vous suivre, même s’ils respecteront probablement peu cette demande"
+    "message": "Demander aux sites de ne pas vous suivre, mais il est peu probable qu'ils respectent cette demande"
   },
   {
     "name": "IDS_SETTINGS_NETWORK_AND_SECURITY",
@@ -1270,7 +1269,7 @@
   {
     "name": "IDS_SETTINGS_NETWORK_AND_SECURITY_DESCRIPTION",
     "source": "Manage how Helium connects to sites, what privacy signals are allowed, and more",
-    "message": "Gérer la façon dont Helium se connecte aux sites, les signaux de confidentialité autorisés et plus encore"
+    "message": "Gérez la façon dont Helium se connecte aux sites, les signaux de confidentialité autorisés et plus encore"
   },
   {
     "name": "IDS_SETTINGS_PRIVACY_SIGNALS_SECTION_TITLE",
@@ -1280,17 +1279,17 @@
   {
     "name": "IDS_SETTINGS_PRIVACY_SIGNALS_DESCRIPTION",
     "source": "Privacy signals communicate your preferences, but do not determine how websites will act. Enabling more signals can make your browser easier to fingerprint by giving it a more unique set of characteristics. Global Privacy Control is more likely to be respected than Do Not Track.",
-    "message": "Les signaux de confidentialité communiquent vos préférences, mais ne déterminent pas le comportement des sites Web. Activer davantage de signaux peut faciliter l’identification de votre navigateur par empreinte numérique en lui donnant un ensemble de caractéristiques plus distinctif. Global Privacy Control a plus de chances d’être respecté que Do Not Track."
+    "message": "Les signaux de confidentialité communiquent vos préférences, mais ne déterminent pas le comportement des sites Web. Activer davantage de signaux peut faciliter l'identification de votre navigateur par empreinte numérique en lui donnant un ensemble de caractéristiques plus distinctif. Global Privacy Control a plus de chances d'être respecté que Do Not Track."
   },
   {
     "name": "IDS_SETTINGS_HTTPS_FIRST_MODE_ENABLED_STRICT_LABEL",
     "source": "Warn about insecure public and local network sites",
-    "message": "M’avertir des sites non sécurisés publics et du réseau local"
+    "message": "M'avertir des sites non sécurisés, publics ou du réseau local"
   },
   {
     "name": "IDS_SETTINGS_HTTPS_FIRST_MODE_ENABLED_BALANCED_LABEL",
     "source": "Warn about insecure public sites",
-    "message": "M’avertir des sites publics non sécurisés"
+    "message": "M'avertir des sites publics non sécurisés"
   },
   {
     "name": "IDS_SETTINGS_HIBERNATED_APPEARANCE_LABEL",
@@ -1305,12 +1304,12 @@
   {
     "name": "IDS_SETTINGS_CENTERED_LOCATION_BAR",
     "source": "Centered address bar",
-    "message": "Barre d’adresse centrée"
+    "message": "Barre d'adresse centrée"
   },
   {
     "name": "IDS_SETTINGS_MINIMAL_LOCATION_BAR",
     "source": "Minimal URL in the address bar",
-    "message": "URL minimale dans la barre d’adresse"
+    "message": "URL minimale dans la barre d'adresse"
   },
   {
     "name": "IDS_EXTENSION_DEBUGGER_ACTIVE",
@@ -1320,27 +1319,27 @@
   {
     "name": "IDS_EXTENSION_DEBUGGER_BUBBLE_MESSAGE",
     "source": "{NUM_EXTENSIONS, plural,\n        =1 {This extension is debugging your browser:}\n        other {These extensions are debugging your browser:}}",
-    "message": "{NUM_EXTENSIONS, plural,\n        =1 {Cette extension débogue votre navigateur :}\n        one {Cette extension débogue votre navigateur :}\n        many {Ces extensions déboguent votre navigateur :}\n        other {Ces extensions déboguent votre navigateur :}}"
+    "message": "{NUM_EXTENSIONS, plural,\n        =1 {Cette extension débogue votre navigateur :}\n        one {Cette extension débogue votre navigateur :}\n        many {Ces extensions déboguent votre navigateur :}\n        other {Ces extensions déboguent votre navigateur :}}"
   },
   {
     "name": "IDS_EXTENSION_DEBUGGER_STOP",
     "source": "Stop <ph name=\"EXTENSION_NAME\">$1<ex>Extension Foo</ex></ph> from debugging your browser",
-    "message": "Empêcher <ph name=\"EXTENSION_NAME\">$1<ex>Extension Foo</ex></ph> de déboguer votre navigateur"
+    "message": "Arrêter le débogage de votre navigateur par <ph name=\"EXTENSION_NAME\">$1<ex>Extension Foo</ex></ph>"
   },
   {
     "name": "IDS_SETTINGS_SHOW_PROGRESS_BAR",
     "source": "Show loading progress in the address bar",
-    "message": "Afficher la progression du chargement dans la barre d’adresse"
+    "message": "Afficher la progression du chargement dans la barre d'adresse"
   },
   {
     "name": "IDS_KEYCHAIN_STARTUP_ERROR",
     "source": "Helium couldn't access the macOS Keychain. To protect your data, the browser will close. If prompted by macOS, allow access to Helium's encryption key. Quit any other copies of Helium, then reopen it.",
-    "message": "Helium n’a pas pu accéder au trousseau macOS. Pour protéger vos données, le navigateur va se fermer. Si macOS vous le demande, autorisez l’accès à la clé de chiffrement de Helium. Quittez toutes les autres instances de Helium, puis rouvrez-le."
+    "message": "Helium n'a pas pu accéder au trousseau macOS. Pour protéger vos données, le navigateur va se fermer. Si macOS vous le demande, autorisez l'accès à la clé de chiffrement d'Helium. Quittez toutes les autres instances d'Helium, puis rouvrez-le."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
     "source": "Configure Helium to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Configurez Helium selon vos goûts et importez des données depuis d’autres navigateurs. Personnalisez-le pour vous sentir comme chez vous ou commencez directement à naviguer."
+    "message": "Configurez Helium selon vos goûts et importez des données depuis d'autres navigateurs. Personnalisez-le pour vous sentir comme chez vous ou commencez directement à naviguer."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
@@ -1350,7 +1349,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
-    "message": "La configuration est terminée, merci d’avoir choisi Helium. Il est temps de retrouver le plaisir de naviguer sur Internet."
+    "message": "La configuration est terminée, merci d'avoir choisi Helium. Il est temps de retrouver le plaisir de naviguer sur Internet."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1365,12 +1364,12 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
     "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Helium by default?",
-    "message": "Plus de confidentialité, de rapidité et de confort. Le tout en un clic. Souhaitez-vous ouvrir les liens dans Helium par défaut ?"
+    "message": "Plus de confidentialité, de rapidité et de confort. Le tout en un clic. Souhaitez-vous ouvrir les liens dans Helium par défaut ?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
-    "message": "Helium ne dispose pas de gestionnaire de mots de passe intégré. Souhaitez-vous en installer un depuis le Web Store ?"
+    "message": "Helium ne dispose pas de gestionnaire de mots de passe intégré. Souhaitez-vous en installer un depuis le Web Store ?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1390,7 +1389,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",
     "source": "Free and closed-source password manager by Apple. Nags about using Safari, requires re-authentication on browser restart, and can't generate passwords.",
-    "message": "Gestionnaire de mots de passe gratuit et à code source fermé d’Apple. Insiste pour que vous utilisiez Safari, exige une nouvelle authentification au redémarrage du navigateur et ne peut pas générer de mots de passe."
+    "message": "Gestionnaire de mots de passe gratuit et à code source fermé d'Apple. Insiste pour que vous utilisiez Safari, exige une nouvelle authentification au redémarrage du navigateur et ne peut pas générer de mots de passe."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_KEE_PASS_XC",
@@ -1410,12 +1409,12 @@
   {
     "name": "IDS_SETTINGS_LAYOUT",
     "source": "Layout",
-    "message": "Mise en page"
+    "message": "Disposition"
   },
   {
     "name": "IDS_SETTINGS_TRANSLATE_PAGE_TITLE",
     "source": "Translate",
-    "message": "Traduire"
+    "message": "Traduction"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_CUSTOM",
@@ -1426,5 +1425,630 @@
     "name": "IDS_SETTINGS_UI_DENSITY_DEFAULT",
     "source": "Default",
     "message": "Par défaut"
+  },
+  {
+    "name": "IDS_SHORTCUT_COMMAND_SWITCH_TO_DYNAMIC_LAYOUT",
+    "source": "Switch to Dynamic layout",
+    "message": "Passer à la disposition Dynamique"
+  },
+  {
+    "name": "IDS_SHORTCUT_COMMAND_CLOSE_WINDOW",
+    "source": "Close window",
+    "message": "Fermer la fenêtre"
+  },
+  {
+    "name": "IDS_SHORTCUT_COMMAND_TOGGLE_ZEN_MODE",
+    "source": "Toggle frameless mode",
+    "message": "Activer/désactiver le mode sans cadre"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_SOUND_MUTE_TAB",
+    "source": "{NUM_TABS, plural, =1 {Mute tab} other {Mute tabs}}",
+    "message": "{NUM_TABS, plural, =1 {Couper le son de l'onglet} one {Couper le son de l'onglet} other {Couper le son des onglets}}"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_SOUND_UNMUTE_TAB",
+    "source": "{NUM_TABS, plural, =1 {Unmute tab} other {Unmute tabs}}",
+    "message": "{NUM_TABS, plural, =1 {Réactiver le son de l'onglet} one {Réactiver le son de l'onglet} other {Réactiver le son des onglets}}"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_SOUND_MUTE_TAB",
+    "source": "{NUM_TABS, plural, =1 {Mute Tab} other {Mute Tabs}}",
+    "message": "{NUM_TABS, plural, =1 {Couper le son de l'onglet} one {Couper le son de l'onglet} other {Couper le son des onglets}}"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_SOUND_UNMUTE_TAB",
+    "source": "{NUM_TABS, plural, =1 {Unmute Tab} other {Unmute Tabs}}",
+    "message": "{NUM_TABS, plural, =1 {Réactiver le son de l'onglet} one {Réactiver le son de l'onglet} other {Réactiver le son des onglets}}"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_RETURN_TO_PINNED_URL",
+    "source": "Return to pinned URL",
+    "message": "Revenir à l'URL épinglée"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_USE_CURRENT_URL_AS_PINNED_URL",
+    "source": "Use current URL as pinned URL",
+    "message": "Utiliser l'URL actuelle comme URL épinglée"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_RETURN_TO_PINNED_URL",
+    "source": "Return to Pinned URL",
+    "message": "Revenir à l'URL épinglée"
+  },
+  {
+    "name": "IDS_TAB_CXMENU_USE_CURRENT_URL_AS_PINNED_URL",
+    "source": "Use Current URL as Pinned URL",
+    "message": "Utiliser l'URL actuelle comme URL épinglée"
+  },
+  {
+    "name": "IDS_SETTINGS_KEEP_PINS",
+    "source": "Keep pinned tabs across windows and sessions",
+    "message": "Conserver les mêmes onglets épinglés dans toutes les fenêtres et sessions"
+  },
+  {
+    "name": "IDS_SETTINGS_KEEP_PINS_DESCRIPTION",
+    "source": "Pinned tabs show up in every window and stay pinned when closed. When disabled, each window keeps its own pinned tabs.",
+    "message": "Les onglets épinglés s'affichent dans toutes les fenêtres et restent épinglés après leur fermeture. Si cette option est désactivée, chaque fenêtre conserve ses propres onglets épinglés."
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_CONNECTIVITY_CHECK",
+    "source": "Detect network sign-in pages",
+    "message": "Détecter les pages de connexion aux réseaux"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_CONNECTIVITY_CHECK_DESCRIPTION",
+    "source": "When a secure website fails to load, Helium will check whether the network wants you to sign in first, like on hotel or airport Wi-Fi, and can open its sign-in page for you. The check is an empty request that doesn't include any of your data. When disabled, Helium won't run this check.",
+    "message": "Lorsqu'un site Web sécurisé ne se charge pas, Helium vérifie si le réseau exige que vous vous connectiez au préalable, comme sur les réseaux Wi-Fi des hôtels ou des aéroports, et peut ouvrir la page de connexion pour vous. Cette vérification consiste à envoyer une requête vide qui ne contient aucune de vos données. Si cette option est désactivée, Helium n'effectue pas cette vérification."
+  },
+  {
+    "name": "IDS_SETTINGS_ADDRESS_BAR",
+    "source": "Address bar",
+    "message": "Barre d'adresse"
+  },
+  {
+    "name": "IDS_SETTINGS_LOCAL_SUGGESTIONS",
+    "source": "Local suggestions",
+    "message": "Suggestions locales"
+  },
+  {
+    "name": "IDS_SETTINGS_LOCAL_SUGGESTIONS_SHOW_HISTORY",
+    "source": "Show browsing history",
+    "message": "Afficher l'historique de navigation"
+  },
+  {
+    "name": "IDS_SETTINGS_LOCAL_SUGGESTIONS_SHOW_BOOKMARKS",
+    "source": "Show bookmarks",
+    "message": "Afficher les favoris"
+  },
+  {
+    "name": "IDS_SETTINGS_CLEAR_BROWSING_DATA_NOW_TAB",
+    "source": "Delete now",
+    "message": "Supprimer maintenant"
+  },
+  {
+    "name": "IDS_SETTINGS_CLEAR_BROWSING_DATA_ON_EXIT_TAB",
+    "source": "Delete on exit",
+    "message": "Supprimer à la fermeture"
+  },
+  {
+    "name": "IDS_SETTINGS_CLEAR_BROWSING_DATA_ON_EXIT_DESCRIPTION",
+    "source": "Selected data is deleted when you close the last window of this profile.",
+    "message": "Les données sélectionnées sont supprimées lorsque vous fermez la dernière fenêtre de ce profil."
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_WEB_PUSH",
+    "source": "Allow receiving push notifications",
+    "message": "Autoriser la réception de notifications push"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_WEB_PUSH_DESCRIPTION",
+    "source": "Websites you allow to send notifications can deliver them through a push server, even when they aren't open. Helium only connects to the push server while at least one website is subscribed. Push messages are end-to-end encrypted. When disabled, websites can't subscribe to push notifications.",
+    "message": "Les sites Web que vous autorisez à envoyer des notifications peuvent vous les transmettre via un serveur push, même lorsqu'ils ne sont pas ouverts. Helium ne se connecte au serveur push que si au moins un site Web y est abonné. Les messages push sont chiffrés de bout en bout. Si cette option est désactivée, les sites Web ne peuvent pas s'abonner aux notifications push."
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_HELIUM",
+    "source": "Helium push server",
+    "message": "Serveur push d'Helium"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_ARIA_LABEL",
+    "source": "Custom push server URL",
+    "message": "URL du serveur push personnalisé"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_INVALID",
+    "source": "Invalid push server URL",
+    "message": "URL du serveur push non valide"
+  },
+  {
+    "name": "IDS_SETTINGS_UI_DENSITY",
+    "source": "Interface density",
+    "message": "Densité de l'interface"
+  },
+  {
+    "name": "IDS_SETTINGS_UI_DENSITY_SPACIOUS",
+    "source": "Spacious",
+    "message": "Aérée"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_PROTECTED_CONTENT",
+    "source": "Protected content",
+    "message": "Contenu protégé"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_PROTECTED_CONTENT_TOGGLE",
+    "source": "Allow sites to play protected content",
+    "message": "Autoriser les sites à lire du contenu protégé"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_PROTECTED_CONTENT_TOGGLE_DESCRIPTION",
+    "source": "This applies to all profiles. If Widevine DRM is installed, turning this off deletes it. You'll be asked before it's downloaded again.",
+    "message": "Ce paramètre s'applique à tous les profils. Si Widevine DRM est installé, désactiver ce paramètre le supprime. Votre autorisation sera demandée avant tout nouveau téléchargement."
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_DRM_DESCRIPTION",
+    "source": "Some streaming sites need Widevine to play protected video and audio. Helium downloads it the first time you allow a site to use it.",
+    "message": "Certains sites de streaming ont besoin de Widevine pour lire des contenus audio et vidéo protégés. Helium le télécharge la première fois que vous autorisez un site à l'utiliser."
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_DRM_ASK",
+    "source": "Sites can ask to use Widevine",
+    "message": "Les sites peuvent demander à utiliser Widevine"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_DRM_OFF",
+    "source": "Don't allow sites to use Widevine",
+    "message": "Ne pas autoriser les sites à utiliser Widevine"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_DRM_ALLOWED",
+    "source": "Allowed to use Widevine",
+    "message": "Sites autorisés à utiliser Widevine"
+  },
+  {
+    "name": "IDS_SETTINGS_HELIUM_DRM_BLOCKED",
+    "source": "Not allowed to use Widevine",
+    "message": "Sites non autorisés à utiliser Widevine"
+  },
+  {
+    "name": "IDS_SITE_SETTINGS_TYPE_HELIUM_DRM",
+    "source": "Widevine DRM",
+    "message": "Widevine DRM"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS",
+    "source": "Containers",
+    "message": "Conteneurs"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_NO_CONTAINER",
+    "source": "No container",
+    "message": "Aucun conteneur"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ADD",
+    "source": "Add container",
+    "message": "Ajouter un conteneur"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ADD_TITLE",
+    "source": "Add container",
+    "message": "Ajouter un conteneur"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_EDIT_TITLE",
+    "source": "Edit container",
+    "message": "Modifier le conteneur"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_EDIT_LABEL",
+    "source": "Edit <ph name=\"CONTAINER\">$1<ex>Work</ex></ph>",
+    "message": "Modifier <ph name=\"CONTAINER\">$1<ex>Work</ex></ph>"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_REMOVE_LABEL",
+    "source": "Remove <ph name=\"CONTAINER\">$1<ex>Work</ex></ph>",
+    "message": "Supprimer <ph name=\"CONTAINER\">$1<ex>Work</ex></ph>"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_NAME",
+    "source": "Name",
+    "message": "Nom"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_COLOR",
+    "source": "Color",
+    "message": "Couleur"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON",
+    "source": "Icon",
+    "message": "Icône"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_PERSONAL",
+    "source": "Personal",
+    "message": "Personnel"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_WORK",
+    "source": "Work",
+    "message": "Travail"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_SHOPPING",
+    "source": "Shopping",
+    "message": "Achats"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_SOCIAL",
+    "source": "Social",
+    "message": "Réseaux sociaux"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_EVENTS",
+    "source": "Events",
+    "message": "Événements"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_BANKING",
+    "source": "Banking",
+    "message": "Banque"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_STAR",
+    "source": "Star",
+    "message": "Étoile"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_TRAVEL",
+    "source": "Travel",
+    "message": "Voyages"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_SCHOOL",
+    "source": "School",
+    "message": "École"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_PRIVATE",
+    "source": "Private",
+    "message": "Privé"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ICON_MESSAGING",
+    "source": "Messaging",
+    "message": "Messagerie"
+  },
+  {
+    "name": "IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE",
+    "source": "Offer to translate pages",
+    "message": "Proposer de traduire les pages"
+  },
+  {
+    "name": "IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE_SUBLABEL",
+    "source": "When on, Helium will offer to translate sites into your preferred language. It can also automatically translate sites.",
+    "message": "Si cette option est activée, Helium vous propose de traduire les sites dans votre langue préférée. Il peut aussi traduire automatiquement les sites."
+  },
+  {
+    "name": "IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE_SUBLABEL_WITH_PDF",
+    "source": "When on, Helium will offer to translate sites and PDFs into your preferred language. It can also automatically translate sites.",
+    "message": "Si cette option est activée, Helium vous propose de traduire les sites et les PDF dans votre langue préférée. Il peut aussi traduire automatiquement les sites."
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_DOWNLOAD_TITLE",
+    "source": "Download translation models?",
+    "message": "Télécharger les modèles de traduction ?"
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_DOWNLOAD_MESSAGE",
+    "source": "To translate <ph name=\"SOURCE_LANGUAGE\">$1<ex>German</ex></ph> to <ph name=\"TARGET_LANGUAGE\">$2<ex>English</ex></ph> on your device, <ph name=\"DOWNLOAD_SIZE\">$3<ex>25 MB</ex></ph> of translation models need to be downloaded first. They stay on your device after.",
+    "message": "Pour effectuer la traduction sur votre appareil (<ph name=\"SOURCE_LANGUAGE\">$1<ex>German</ex></ph> vers <ph name=\"TARGET_LANGUAGE\">$2<ex>English</ex></ph>), vous devez d'abord télécharger <ph name=\"DOWNLOAD_SIZE\">$3<ex>25 MB</ex></ph> de modèles de traduction. Ces modèles resteront ensuite sur votre appareil."
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_DOWNLOAD_ACCEPT",
+    "source": "Download",
+    "message": "Télécharger"
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_DOWNLOAD_IN_PROGRESS",
+    "source": "Downloading…",
+    "message": "Téléchargement en cours…"
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_DOWNLOAD_PROGRESS",
+    "source": "<ph name=\"DOWNLOADED\">$1<ex>12.4</ex></ph> of <ph name=\"TOTAL\">$2<ex>25.0 MB</ex></ph>",
+    "message": "<ph name=\"DOWNLOADED\">$1<ex>12.4</ex></ph> sur <ph name=\"TOTAL\">$2<ex>25.0 MB</ex></ph>"
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_SYSTEM_TITLE",
+    "source": "Install translation languages?",
+    "message": "Installer les langues nécessaires à la traduction ?"
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_SYSTEM_MESSAGE",
+    "source": "To translate <ph name=\"SOURCE_LANGUAGE\">$1<ex>German</ex></ph> to <ph name=\"TARGET_LANGUAGE\">$2<ex>English</ex></ph> on your device, both languages need to be installed in your system settings first. The page is translated once they are.",
+    "message": "Pour effectuer la traduction sur votre appareil (<ph name=\"SOURCE_LANGUAGE\">$1<ex>German</ex></ph> vers <ph name=\"TARGET_LANGUAGE\">$2<ex>English</ex></ph>), vous devez d'abord installer les deux langues dans les paramètres système. La page sera traduite dès qu'elles seront installées."
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_SYSTEM_ACCEPT",
+    "source": "Open Settings",
+    "message": "Ouvrir les paramètres"
+  },
+  {
+    "name": "IDS_TRANSLATE_SETUP_SYSTEM_IN_PROGRESS",
+    "source": "Waiting for languages…",
+    "message": "En attente de l'installation des langues…"
+  },
+  {
+    "name": "IDS_SETTINGS_HORIZONTAL_TAB_SCROLL_BUTTONS",
+    "source": "Show scroll buttons when tabs don't fit",
+    "message": "Afficher les boutons de défilement lorsque les onglets manquent de place"
+  },
+  {
+    "name": "IDS_PAGE_INFO_STATE_TEXT_HELIUM_DRM_ASK",
+    "source": "Can ask to play protected content",
+    "message": "Peut demander à lire du contenu protégé"
+  },
+  {
+    "name": "IDS_HELIUM_DRM_INSTALL_FRAGMENT",
+    "source": "Install Widevine to play protected content",
+    "message": "Installer Widevine pour lire du contenu protégé"
+  },
+  {
+    "name": "IDS_HELIUM_DRM_PLAYBACK_FRAGMENT",
+    "source": "Use Widevine to play protected content",
+    "message": "Utiliser Widevine pour lire du contenu protégé"
+  },
+  {
+    "name": "IDS_HELIUM_DRM_INSTALL_EXPLANATION",
+    "source": "Widevine is closed-source DRM software from Google. Some sites need it to play protected content. If you allow this, Helium will install it now and ask again before another site uses it. Sites that use Widevine will be able to see which protected formats your device supports, which could help them fingerprint and track you.\n\nBy installing Widevine, you agree to Google's terms of use. Helium is unable to inspect or verify the contents of the Widevine component, and is not responsible for any loss or damage from your use of it.",
+    "message": "Widevine est un logiciel de gestion des droits numériques (DRM) à code source fermé développé par Google. Certains sites en ont besoin pour lire du contenu protégé. Si vous donnez votre accord, Helium l'installera maintenant et vous demandera à nouveau votre autorisation avant qu'un autre site ne l'utilise. Les sites qui utilisent Widevine pourront savoir quels formats protégés votre appareil prend en charge, ce qui pourrait les aider à établir votre empreinte numérique et à vous suivre à la trace.\n\nEn installant Widevine, vous acceptez les conditions d'utilisation de Google. Helium ne peut ni examiner ni vérifier le contenu du composant Widevine et décline toute responsabilité en cas de perte ou de dommage résultant de son utilisation."
+  },
+  {
+    "name": "IDS_HELIUM_DRM_PLAYBACK_EXPLANATION",
+    "source": "This site will be able to see which protected formats your device supports, which could help it fingerprint and track you. Allow only if you trust this site.",
+    "message": "Ce site pourra savoir quels formats protégés votre appareil prend en charge, ce qui pourrait l'aider à établir votre empreinte numérique et à vous suivre à la trace. N'accordez cette autorisation que si vous faites confiance à ce site."
+  },
+  {
+    "name": "IDS_HELIUM_DRM_BLOCK_BY_DEFAULT",
+    "source": "Block on other sites by default",
+    "message": "Bloquer par défaut sur les autres sites"
+  },
+  {
+    "name": "IDS_HELIUM_DRM_DOWNLOADING",
+    "source": "Installing Widevine...",
+    "message": "Installation de Widevine…"
+  },
+  {
+    "name": "IDS_HELIUM_DRM_FAILED",
+    "source": "Couldn't install Widevine.",
+    "message": "Impossible d'installer Widevine."
+  },
+  {
+    "name": "IDS_HELIUM_DRM_SERVICES_DISABLED",
+    "source": "Widevine can't be installed while component updates are turned off. Turn them on in Helium services, then reload this page.",
+    "message": "Impossible d'installer Widevine tant que les mises à jour des composants sont désactivées. Activez-les dans les services Helium, puis actualisez cette page."
+  },
+  {
+    "name": "IDS_HELIUM_DRM_OPEN_SETTINGS",
+    "source": "Open Helium services",
+    "message": "Ouvrir les services Helium"
+  },
+  {
+    "name": "IDS_HELIUM_DRM_RELAUNCH_MESSAGE",
+    "source": "Relaunch Helium to finish installing Widevine.",
+    "message": "Relancez Helium pour terminer l'installation de Widevine."
+  },
+  {
+    "name": "IDS_HOVER_CARD_DOMAIN_IN_CONTAINER",
+    "source": "<ph name=\"CONTAINER\">$1<ex>Work</ex></ph> · <ph name=\"DOMAIN\">$2<ex>example.com</ex></ph>",
+    "message": "<ph name=\"CONTAINER\">$1<ex>Work</ex></ph> · <ph name=\"DOMAIN\">$2<ex>example.com</ex></ph>"
+  },
+  {
+    "name": "IDS_PROFILE_MENU_CONTAINERS_TITLE",
+    "source": "Containers",
+    "message": "Conteneurs"
+  },
+  {
+    "name": "IDS_HELIUM_APPROVE_UPDATE_MENU_ITEM",
+    "source": "Update Helium",
+    "message": "Mettre à jour Helium"
+  },
+  {
+    "name": "IDS_HELIUM_APPROVE_UPDATE_STATUS",
+    "source": "Version <ph name=\"VERSION\">$1<ex>0.22.1.1</ex></ph> needs your approval to install. Choose \"Update Helium\" in the menu to continue.",
+    "message": "L'installation de la version <ph name=\"VERSION\">$1<ex>0.22.1.1</ex></ph> nécessite votre autorisation. Sélectionnez « Mettre à jour Helium » dans le menu pour continuer."
+  },
+  {
+    "name": "IDS_CXMENU_NO_CONTAINER",
+    "source": "No container",
+    "message": "Aucun conteneur"
+  },
+  {
+    "name": "IDS_CXMENU_OPEN_CONTAINERS_SETTINGS",
+    "source": "Manage containers",
+    "message": "Gérer les conteneurs"
+  },
+  {
+    "name": "IDS_CXMENU_NEW_TEMPORARY_CONTAINER",
+    "source": "New temporary container",
+    "message": "Nouveau conteneur temporaire"
+  },
+  {
+    "name": "IDS_CXMENU_NO_CONTAINER",
+    "source": "No Container",
+    "message": "Aucun conteneur"
+  },
+  {
+    "name": "IDS_CXMENU_OPEN_CONTAINERS_SETTINGS",
+    "source": "Manage Containers",
+    "message": "Gérer les conteneurs"
+  },
+  {
+    "name": "IDS_CXMENU_NEW_TEMPORARY_CONTAINER",
+    "source": "New Temporary Container",
+    "message": "Nouveau conteneur temporaire"
+  },
+  {
+    "name": "IDS_CONTAINERS_DEFAULT_PERSONAL_NAME",
+    "source": "Personal",
+    "message": "Personnel"
+  },
+  {
+    "name": "IDS_CONTAINERS_DEFAULT_WORK_NAME",
+    "source": "Work",
+    "message": "Travail"
+  },
+  {
+    "name": "IDS_CONTAINERS_DEFAULT_SOCIAL_NAME",
+    "source": "Social",
+    "message": "Réseaux sociaux"
+  },
+  {
+    "name": "IDS_CONTAINERS_DEFAULT_SCHOOL_NAME",
+    "source": "School",
+    "message": "École"
+  },
+  {
+    "name": "IDS_CONTAINERS_TEMPORARY_NAME",
+    "source": "Temporary <ph name=\"TAG\">$1<ex>3F9A</ex></ph>",
+    "message": "Temporaire <ph name=\"TAG\">$1<ex>3F9A</ex></ph>"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_TITLE",
+    "source": "Import from other browsers",
+    "message": "Importer des données depuis d'autres navigateurs"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_SUBTITLE",
+    "source": "Transfer your bookmarks, history, and extensions from other browsers.",
+    "message": "Transférez vos favoris, votre historique et vos extensions depuis d'autres navigateurs."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_PROMPT_TITLE",
+    "source": "Find browsers to import from",
+    "message": "Rechercher des navigateurs depuis lesquels importer des données"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_PROMPT_PERMISSION",
+    "source": "Allow Helium to look for other browsers on this device so you can choose what to transfer.",
+    "message": "Autorisez Helium à rechercher d'autres navigateurs sur cet appareil afin de choisir les données à transférer."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_NO_BROWSERS",
+    "source": "No compatible browsers could be found.",
+    "message": "Aucun navigateur compatible n'a été trouvé."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_DISCOVERY_ERROR",
+    "source": "An error occurred. Please try again.",
+    "message": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_MAC_NOTICE_TITLE",
+    "source": "Don't see your previous browser?",
+    "message": "Votre ancien navigateur ne s'affiche pas ?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_MAC_NOTICE_BODY",
+    "source": "macOS protects some browsers from being automatically detected. To see more options, allow Helium to access them in <ph name=\"BEGIN_LINK_SETTINGS\">$1</ph>System Settings<ph name=\"END_LINK_SETTINGS\">$2</ph>.",
+    "message": "macOS empêche la détection automatique de certains navigateurs. Pour afficher davantage d'options, autorisez Helium à y accéder dans les <ph name=\"BEGIN_LINK_SETTINGS\">$1</ph>Réglages Système<ph name=\"END_LINK_SETTINGS\">$2</ph>."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTIVITY_CHECK_TITLE",
+    "source": "Detect network sign-in pages",
+    "message": "Détecter les pages de connexion aux réseaux"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTIVITY_CHECK_DESC",
+    "source": "When a secure website fails to load, Helium checks whether the network wants you to sign in first, like on hotel or airport Wi-Fi. The check is an empty request that doesn't include any of your data.",
+    "message": "Lorsqu'un site Web sécurisé ne se charge pas, Helium vérifie si le réseau exige que vous vous connectiez au préalable, comme sur les réseaux Wi-Fi des hôtels ou des aéroports. Cette vérification consiste à envoyer une requête vide qui ne contient aucune de vos données."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_WEB_PUSH_TITLE",
+    "source": "Allow receiving push notifications",
+    "message": "Autoriser la réception de notifications push"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_WEB_PUSH_DESC",
+    "source": "Websites you allow to send notifications can deliver them through the Helium push server, even when they aren't open. Helium only connects to it while at least one website is subscribed. When disabled, websites can't subscribe to push notifications.",
+    "message": "Les sites Web que vous autorisez à envoyer des notifications peuvent vous les transmettre via le serveur push d'Helium, même lorsqu'ils ne sont pas ouverts. Helium ne se connecte à ce serveur que si au moins un site Web y est abonné. Si cette option est désactivée, les sites Web ne peuvent pas s'abonner aux notifications push."
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_DESCRIPTION",
+    "source": "Containers keep cookies and site data separate, so you can sign in to multiple accounts on the same site at once. Right-click a link to open it in a container.",
+    "message": "Les conteneurs isolent les cookies et les données de site, ce qui vous permet de vous connecter à plusieurs comptes à la fois sur un même site. Faites un clic droit sur un lien pour l'ouvrir dans un conteneur."
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_ENABLE",
+    "source": "Enable containers",
+    "message": "Activer les conteneurs"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_NEW_TAB_TARGET",
+    "source": "Default container for new tabs",
+    "message": "Conteneur par défaut pour les nouveaux onglets"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_NEW_TEMPORARY",
+    "source": "New temporary container",
+    "message": "Nouveau conteneur temporaire"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_NEW_TEMPORARY_DESCRIPTION",
+    "source": "Each new tab opens in its own temporary container.",
+    "message": "Chaque nouvel onglet s'ouvre dans son propre conteneur temporaire."
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_REMOVE_TITLE",
+    "source": "Remove “<ph name=\"CONTAINER\">$1<ex>Work</ex></ph>”?",
+    "message": "Supprimer « <ph name=\"CONTAINER\">$1<ex>Work</ex></ph> » ?"
+  },
+  {
+    "name": "IDS_SETTINGS_CONTAINERS_REMOVE_DESCRIPTION",
+    "source": "Removing this container won’t close its tabs. Helium will delete its cookies and site data on startup once none of its tabs are open or listed under Recently closed.",
+    "message": "La suppression de ce conteneur ne fermera pas ses onglets. Helium supprimera ses cookies et ses données de site au démarrage, une fois que plus aucun de ses onglets ne sera ouvert ni répertorié dans la section « Récemment fermés »."
+  },
+  {
+    "name": "IDS_NEW_TAB_BUTTON_CXMENU_NEW_TAB_IN_CONTAINER",
+    "source": "New tab in a container",
+    "message": "Nouvel onglet dans un conteneur"
+  },
+  {
+    "name": "IDS_NEW_TAB_BUTTON_CXMENU_NEW_TAB_IN_CONTAINER",
+    "source": "New Tab in a Container",
+    "message": "Nouvel onglet dans un conteneur"
+  },
+  {
+    "name": "IDS_TAB_AX_LABEL_CONTAINER_FORMAT",
+    "source": "<ph name=\"TAB_TITLE\">$1<ex>Google Hangouts</ex></ph> - Container: <ph name=\"CONTAINER\">$2<ex>Work</ex></ph>",
+    "message": "<ph name=\"TAB_TITLE\">$1<ex>Google Hangouts</ex></ph> - Conteneur : <ph name=\"CONTAINER\">$2<ex>Work</ex></ph>"
+  },
+  {
+    "name": "IDS_AVATAR_BUTTON_CONTAINER_TOOLTIP",
+    "source": "Container: <ph name=\"CONTAINER\">$1<ex>Work</ex></ph>",
+    "message": "Conteneur : <ph name=\"CONTAINER\">$1<ex>Work</ex></ph>"
+  },
+  {
+    "name": "IDS_CXMENU_OPEN_IN_CONTAINER",
+    "source": "Open a copy in a container",
+    "message": "Ouvrir une copie dans un conteneur"
+  },
+  {
+    "name": "IDS_CXMENU_OPEN_LINK_IN_CONTAINER",
+    "source": "Open link in a container",
+    "message": "Ouvrir le lien dans un conteneur"
+  },
+  {
+    "name": "IDS_CXMENU_OPEN_IN_CONTAINER",
+    "source": "Open a Copy in a Container",
+    "message": "Ouvrir une copie dans un conteneur"
+  },
+  {
+    "name": "IDS_CXMENU_OPEN_LINK_IN_CONTAINER",
+    "source": "Open Link in a Container",
+    "message": "Ouvrir le lien dans un conteneur"
   }
 ]
